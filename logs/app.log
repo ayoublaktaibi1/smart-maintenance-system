@@ -1,0 +1,10 @@
+2026-04-24 19:26:41,224 - INFO - Simulation terminée. Lignes: 100
+2026-04-24 19:26:41,225 - INFO - Anomalies: [83, 53, 70, 45, 44, 39, 22, 80]
+2026-04-24 19:54:20,525 - INFO - CSV généré: 100 lignes
+2026-04-24 19:54:20,528 - INFO - Anomalies: [83, 53, 70, 45, 44, 39, 22, 80]
+2026-04-24 19:54:20,576 - INFO - CSV normalisé généré
+2026-04-24 19:54:20,881 - INFO - Temps d'apprentissage: 0.2240 secondes
+2026-04-24 20:07:22,889 - INFO - CSV généré: 100 lignes
+2026-04-24 20:07:22,890 - INFO - Anomalies: [83, 53, 70, 45, 44, 39, 22, 80]
+2026-04-24 20:07:22,925 - INFO - CSV normalisé généré
+2026-04-24 20:07:23,186 - INFO - Temps d'apprentissage: 0.2044 secondes
